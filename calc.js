@@ -1,1 +1,1 @@
-function jutos(c, i){return c * i; }
+function jutos(c, i){return c * i/12; }
