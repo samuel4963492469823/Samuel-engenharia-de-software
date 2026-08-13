@@ -1,3 +1,4 @@
-# samuel-lab
-Repositorio da disciplina de Engenharia de Software.
-Exercicios praticos e testes de Git.
+
+# Samuel-engenheira-de-software
+o repostitorio comten um calculo simples de juros
+
