@@ -1,2 +1,2 @@
 //calculo de juros
-function jutos(c, i){return c * i/12; }
+function jutos(c, i){return (c * i)/100; }
